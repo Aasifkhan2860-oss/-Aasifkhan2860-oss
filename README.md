@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Aasif Khan</h1>
-<h3 align="center">Java Full Stack Developer | Spring Boot • Thymeleaf • MySQL • Spring Security</h3>
+<h3 align="center">Java Full Stack Developer | Spring Boot • Spring Security • AWS • AI-Assisted Dev</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Aasifkhan2860-oss&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
@@ -10,12 +10,13 @@
 
 ### 🚀 About Me
 
-- 🎓 Final Year **B.Tech Computer Science** Student at Dr. Babasaheb Ambedkar Technological University
-- 💻 Java Full Stack Developer — building real-world applications with **Spring Boot, Spring Security, JPA/Hibernate, MySQL**
-- 🏥 Built a **Hospital Management System** — 8 role-based dashboards, 50+ features, fully integrated with MySQL database
-- 🌱 Currently expanding into **React** and cloud deployment
-- 📍 Based in Jalna, Maharashtra | Open to **Remote & On-site** opportunities across India and internationally
-- ⚡ I enjoy turning complex real-world problems into clean, working software
+- 🎓 **B.Tech Computer Science Graduate** — Dr. Babasaheb Ambedkar Technological University
+- 💻 Java Full Stack Developer — building **end-to-end** applications with Spring Boot, Spring Security, JPA/Hibernate, MySQL
+- ☁️ Cloud experience with **AWS** — deploying and managing web applications
+- 🤖 **AI-Assisted Development** — using AI tools to boost productivity and code quality
+- 🏥 Built a **Hospital Management System** — 8 role-based dashboards, 50+ features, fully integrated with MySQL
+- 🌱 Currently expanding into **React**
+- 📍 Jalna, Maharashtra | Open to **Remote, Hybrid & On-site** — India & International 🌍
 
 ---
 
@@ -35,20 +36,27 @@
 ![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 
 **Frontend**
 
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
 
-**Database & Tools**
+**Cloud & DevOps**
 
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+**Tools & IDE**
+
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 
 ---
 
@@ -63,7 +71,7 @@ A full-stack hospital management platform built with Java 21 and Spring Boot 3, 
 - 📊 Analytics dashboards with **Chart.js** (bar, pie, line charts)
 - 🌐 Multi-language support with **i18n**
 - 🎨 Responsive UI with **Thymeleaf + Bootstrap 5**
-- ⚙️ 50+ features including doctor/patient management, appointment scheduling, billing & prescription management
+- ⚙️ 50+ features — doctor/patient management, appointments, billing, prescriptions
 
 > 🔗 Repository coming soon...
 
