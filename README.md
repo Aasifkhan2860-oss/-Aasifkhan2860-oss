@@ -73,7 +73,7 @@ A full-stack hospital management platform built with Java 21 and Spring Boot 3, 
 - 🎨 Responsive UI with **Thymeleaf + Bootstrap 5**
 - ⚙️ 50+ features — doctor/patient management, appointments, billing, prescriptions
 
-> 🔗 Repository coming soon...
+> 🔗 [View Repository](https://github.com/Aasifkhan2860-oss/hospital-management-system)
 
 ---
 
