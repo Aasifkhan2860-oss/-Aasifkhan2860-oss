@@ -12,8 +12,8 @@
 
 - 🎓 **B.Tech Computer Science Graduate** — Dr. Babasaheb Ambedkar Technological University
 - 💻 Java Full Stack Developer — building **end-to-end** applications with Spring Boot, Spring Security, JPA/Hibernate, MySQL
+- 🤖 Built an **AI-powered SaaS platform** integrating Google Gemini API for real-world developer tooling
 - ☁️ Cloud experience with **AWS** — deploying and managing web applications
-- 🤖 **AI-Assisted Development** — using AI tools to boost productivity and code quality
 - 🏥 Built a **Hospital Management System** — 8 role-based dashboards, 50+ features, fully integrated with MySQL
 - 🌱 Currently expanding into **React**
 - 📍 Jalna, Maharashtra | Open to **Remote, Hybrid & On-site** — India & International 🌍
@@ -37,6 +37,12 @@
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+
+**AI & Integrations**
+
+![Gemini API](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OAuth2](https://img.shields.io/badge/OAuth2.0-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 **Frontend**
 
@@ -60,35 +66,60 @@
 
 ---
 
-### 📌 Featured Project
+### 📌 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**⚡ DebugPilot AI**
+
+AI-powered developer productivity platform — analyzes Java errors, reviews code, and scores resumes using **Google Gemini API**, secured with JWT + Google OAuth2.
+
+- 🔐 JWT auth + Google OAuth2 login
+- 🔍 AI Error Analyzer (Meaning, Root Cause, Fix, Best Practice)
+- 🛡️ AI Code Review (Bugs, Security, Optimization, Naming)
+- 📄 Resume ATS Scoring with PDF parsing
+- 💬 Unified Chat History with filters
+- 🌗 Light/Dark theme, fully responsive
+
+**Stack:** Java, Spring Boot, Spring Security, Hibernate, MySQL, Gemini API, JavaScript
+
+> 🔗 [View Repository](https://github.com/Aasifkhan2860-oss/debugpilot-ai)
+
+</td>
+<td width="50%" valign="top">
 
 **🏥 Hospital Management System**
 
-A full-stack hospital management platform built with Java 21 and Spring Boot 3, supporting **8 distinct user roles** with secure role-based access control.
+A full-stack hospital management platform supporting **8 distinct user roles** with secure role-based access control.
 
-- 🔐 Authentication & authorization using **Spring Security**
-- 🗄️ Relational database design with **JPA/Hibernate + MySQL**
-- 📊 Analytics dashboards with **Chart.js** (bar, pie, line charts)
-- 🌐 Multi-language support with **i18n**
-- 🎨 Responsive UI with **Thymeleaf + Bootstrap 5**
-- ⚙️ 50+ features — doctor/patient management, appointments, billing, prescriptions
+- 🔐 Authentication & authorization via Spring Security
+- 🗄️ Relational schema with JPA/Hibernate + MySQL
+- 📊 Analytics dashboards with Chart.js
+- 🌐 Multi-language support with i18n
+- 🎨 Responsive UI with Thymeleaf + Bootstrap 5
+- ⚙️ 50+ features — appointments, billing, prescriptions
+
+**Stack:** Java 21, Spring Boot 3, Thymeleaf, Bootstrap, MySQL
 
 > 🔗 [View Repository](https://github.com/Aasifkhan2860-oss/hospital-management-system)
+
+</td>
+</tr>
+</table>
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aasifkhan2860-oss&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Aasifkhan2860-oss&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aasifkhan2860-oss&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="40%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aasifkhan2860-oss&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aasifkhan2860-oss&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=Aasifkhan2860-oss&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="60%" />
 </p>
 
 ---
