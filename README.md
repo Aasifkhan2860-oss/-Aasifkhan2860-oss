@@ -83,7 +83,7 @@ AI-powered developer productivity platform — analyzes Java errors, reviews cod
 - 💬 Unified Chat History with filters
 - 🌗 Light/Dark theme, fully responsive
 
-**Stack:** Java, Spring Boot, Spring Security, Hibernate, MySQL, Gemini API, JavaScript
+**Stack:** Java 25, Spring Boot 4, Spring Security, Hibernate, MySQL, Gemini API, JavaScript
 
 > 🔗 [View Repository](https://github.com/Aasifkhan2860-oss/debugpilot-ai)
 
@@ -111,13 +111,13 @@ A full-stack hospital management platform supporting **8 distinct user roles** w
 
 ---
 
+
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aasifkhan2860-oss&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aasifkhan2860-oss&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="40%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Aasifkhan2860-oss&show_icons=true&theme=radical" alt="GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aasifkhan2860-oss&layout=compact&theme=radical" alt="Top Languages" width="40%" />
 </p>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Aasifkhan2860-oss&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="60%" />
 </p>
@@ -130,7 +130,7 @@ A full-stack hospital management platform supporting **8 distinct user roles** w
   <a href="https://www.linkedin.com/in/aasif-khan123">
     <img src="https://img.shields.io/badge/LinkedIn-Aasif%20Khan-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:your-email@gmail.com">
+  <a href="mailto:khanaleem7427@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
