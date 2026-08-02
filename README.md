@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Aasif Khan</h1>
-<h3 align="center">Java Full Stack Developer | Spring Boot • Spring Security • AWS • AI-Assisted Dev</h3>
+<h3 align="center"> Full Stack Developer | Spring Boot • Spring Security • AWS • AI-Assisted Dev</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Aasifkhan2860-oss&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
@@ -11,12 +11,12 @@
 ### 🚀 About Me
 
 - 🎓 **B.Tech Computer Science Graduate** — Dr. Babasaheb Ambedkar Technological University
-- 💻 Java Full Stack Developer — building **end-to-end** applications with Spring Boot, Spring Security, JPA/Hibernate, MySQL
+- 💻 Full Stack Developer — building **end-to-end** applications with Spring Boot, Spring Security, JPA/Hibernate, MySQL
 - 🤖 Built an **AI-powered SaaS platform** integrating Google Gemini API for real-world developer tooling
 - ☁️ Cloud experience with **AWS** — deploying and managing web applications
 - 🏥 Built a **Hospital Management System** — 8 role-based dashboards, 50+ features, fully integrated with MySQL
 - 🌱 Currently expanding into **React**
-- 📍 Jalna, Maharashtra | Open to **Remote, Hybrid & On-site** — India & International 🌍
+- 📍 Maharashtra | Open to **Remote, Hybrid & On-site** — India & International 🌍
 
 ---
 
@@ -135,4 +135,4 @@ A full-stack hospital management platform supporting **8 distinct user roles** w
   </a>
 </p>
 
-<p align="center"><i>💼 Open to Java Full Stack Developer roles — Remote, Hybrid & On-site | India & International 🌍</i></p>
+<p align="center"><i>💼 Open to Full Stack Developer roles — Remote, Hybrid & On-site | India & International 🌍</i></p>
